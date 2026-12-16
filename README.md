@@ -25,6 +25,7 @@
 | [1833-maximum-ice-cream-bars](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
+| [2656-maximum-sum-with-exactly-k-elements](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 ## Two Pointers
@@ -40,6 +41,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1833-maximum-ice-cream-bars](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1833-maximum-ice-cream-bars/) | Medium |
+| [2656-maximum-sum-with-exactly-k-elements](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
