@@ -68,6 +68,7 @@
 | [0268-missing-number](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0395-longest-substring-with-at-least-k-repeating-characters/) | Medium |
+| [0438-find-all-anagrams-in-a-string](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0594-longest-harmonious-subsequence](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -107,6 +108,7 @@
 | [0043-multiply-strings](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0043-multiply-strings/) | Medium |
 | [0187-repeated-dna-sequences](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0395-longest-substring-with-at-least-k-repeating-characters/) | Medium |
+| [0438-find-all-anagrams-in-a-string](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
@@ -120,6 +122,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0395-longest-substring-with-at-least-k-repeating-characters/) | Medium |
+| [0438-find-all-anagrams-in-a-string](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0594-longest-harmonious-subsequence](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0904-fruit-into-baskets/) | Medium |
