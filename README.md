@@ -108,6 +108,7 @@
 | [0187-repeated-dna-sequences](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0395-longest-substring-with-at-least-k-repeating-characters/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
+| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
@@ -127,6 +128,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
+| [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1652-defuse-the-bomb](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1652-defuse-the-bomb/) | Easy |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
