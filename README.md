@@ -49,6 +49,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0088-merge-sorted-array/) | Easy |
+| [0242-valid-anagram](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0594-longest-harmonious-subsequence](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0594-longest-harmonious-subsequence/) | Easy |
@@ -66,6 +67,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0187-repeated-dna-sequences](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0219-contains-duplicate-ii/) | Easy |
+| [0242-valid-anagram](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0395-longest-substring-with-at-least-k-repeating-characters/) | Medium |
@@ -109,6 +111,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0043-multiply-strings](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0043-multiply-strings/) | Medium |
 | [0187-repeated-dna-sequences](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0187-repeated-dna-sequences/) | Medium |
+| [0242-valid-anagram](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0242-valid-anagram/) | Easy |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0395-longest-substring-with-at-least-k-repeating-characters/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0567-permutation-in-string](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0567-permutation-in-string/) | Medium |
