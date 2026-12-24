@@ -26,6 +26,7 @@
 | [1652-defuse-the-bomb](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1652-defuse-the-bomb/) | Easy |
 | [1833-maximum-ice-cream-bars](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1833-maximum-ice-cream-bars/) | Medium |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
@@ -55,6 +56,7 @@
 | [0594-longest-harmonious-subsequence](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1833-maximum-ice-cream-bars](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1833-maximum-ice-cream-bars/) | Medium |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -78,6 +80,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
@@ -118,6 +121,7 @@
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
+| [2273-find-resultant-array-after-removing-anagrams](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Aditi-Nagave/Leetcode-DSA-Practice/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 ## Sliding Window
